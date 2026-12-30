@@ -92,6 +92,7 @@ MIT License – frei verwendbar, veränderbar und weitergegeben werden.
 
 ## Weitere Empfohlene Liste:
 
+- **[Altworthy](https://altworthy.com/european-alternatives)** - Europäische Alternativen zu Google und Microsoft nach Land und Einsatzzweck, mit Quellen zu Anbietern und Preisen.
 - **[Awesome-privacy](https://github.com/Lissy93/awesome-privacy)** - Ist auf Englisch, aber gute Referencen mit dabei
 - **[Awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)** - für Self-Hoster, wenn alles im Haus bleiben soll
 
